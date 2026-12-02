@@ -71,7 +71,7 @@
     "remark-gfm": "^4.0.1",
     "resize-observer-polyfill": "^1.5.1",
     "sass": "^1.108.2",
-    "sass-loader": "^17.1.0",
+    "sass-loader": "^17.1.1",
     "storybook": "^10.6.10",
     "storybook-react-i18next": "^10.1.4",
     "style-loader": "^4.0.0",
