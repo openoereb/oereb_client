@@ -6,6 +6,8 @@ Changelog
 
 https://github.com/openoereb/oereb_client/milestone/20
 
+- Drop support for Python 3.10
+
 2.4.0
 *****
 
