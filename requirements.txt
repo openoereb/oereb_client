@@ -4,7 +4,7 @@ httpretty==1.1.4
 pluggy==1.7.0
 pycodestyle==2.15.0
 pyflakes==4.0.1
-pyramid_debugtoolbar==4.12.1
+pyramid_debugtoolbar==4.13
 pytest==9.2.0
 pytest-cov==7.1.0
 requests-mock==1.12.1
