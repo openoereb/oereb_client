@@ -1,13 +1,13 @@
 import js from "@eslint/js";
 import globals from "globals";
-import reactRecommended from "eslint-plugin-react/configs/recommended.js";
+import eslintReact from "@eslint-react/eslint-plugin";
 import vitest from "@vitest/eslint-plugin";
 import vitestGlobals from "eslint-plugin-vitest-globals";
 import simpleImportSort from "eslint-plugin-simple-import-sort";
 
 export default [
   js.configs.recommended,
-  reactRecommended,
+  eslintReact.configs["recommended"],
   {
     files: [
       "oereb_client/**/*.{js,jsx,mjs,cjs,ts,tsx}",
@@ -23,7 +23,6 @@ export default [
       "simple-import-sort": simpleImportSort
     },
     languageOptions: {
-      ...reactRecommended.languageOptions,
       parserOptions: {
         ecmaFeatures: {
           jsx: true
