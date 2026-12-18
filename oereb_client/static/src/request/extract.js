@@ -100,14 +100,11 @@ export const groupRestrictionsByTopic = function (restrictions, concernedThemes)
     const code = sanitizeTopicCode(restriction.Theme);
     const lawstatus = restriction.Lawstatus.Code;
     if (!Reflect.apply(Object.prototype.hasOwnProperty, restrictionsByTopic, [code])) {
-      let themeText = null;
+      let themeText = restriction.Theme.Text;
       let subThemeText = null;
       if (isString(restriction.Theme.SubCode)) {
         subThemeText = restriction.Theme.Text;
         themeText = getParentTheme(restriction.Theme, concernedThemes).Text;
-      }
-      else {
-        themeText = restriction.Theme.Text;
       }
       restrictionsByTopic[code] = {
         themeText,
