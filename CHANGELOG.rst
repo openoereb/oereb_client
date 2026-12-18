@@ -1,12 +1,19 @@
 Changelog
 ---------
 
-2.4.1 (current dev)
+2.5.1 (current dev)
 *******************
+
+https://github.com/openoereb/oereb_client/milestone/21
+
+2.5.0
+*****
 
 https://github.com/openoereb/oereb_client/milestone/20
 
 - Drop support for Python 3.10
+- Add support for Python 3.15
+- Dependency updates
 
 2.4.0
 *****

@@ -2,10 +2,6 @@
 # Variable definitions
 # ********************
 
-# Environment and python
-VENV_BIN ?= .venv/bin/
-PYTHON_VERSION ?= python3
-
 # Package name and version
 PKG = oereb_client
 PKG_VERSION = $(if ${VERSION},${VERSION},main)
@@ -26,13 +22,13 @@ TEST_JS += $(shell find test/js -name '*.test.js')
 # *******************
 
 .venv/.timestamp:
-	$(PYTHON_VERSION) -m venv .venv
-	$(VENV_BIN)pip install --upgrade pip
+	python3 -m venv .venv
+	.venv/bin/pip3 install --upgrade pip
 	touch $@
 
 .venv/.requirements.timestamp: .venv/.timestamp requirements.txt setup.py
-	$(VENV_BIN)pip install wheel
-	$(VENV_BIN)pip install -r requirements.txt
+	.venv/bin/pip3 install wheel
+	.venv/bin/pip3 install -r requirements.txt
 	touch $@
 
 node_modules/.timestamp: package.json
@@ -119,7 +115,7 @@ build: install oereb_client/static/build/.timestamp
 
 .PHONY: serve
 serve: build app.ini
-	uwsgi --plugin $(PYTHON_VERSION) --http-socket 0.0.0.0:8080 --ini-paste-logged /app/app.ini
+	uwsgi --plugin python3 --http-socket 0.0.0.0:8080 --ini-paste-logged /app/app.ini
 
 .PHONY: serve-dev
 serve-dev: build app.ini node_modules/.timestamp .venv/.requirements.timestamp
@@ -128,7 +124,7 @@ serve-dev: build app.ini node_modules/.timestamp .venv/.requirements.timestamp
 
 .PHONY: serve-devwin
 serve-devwin: build pserve.ini
-	DEVELOPMENT=true $(VENV_BIN)pserve pserve.ini --reload
+	DEVELOPMENT=true .venv/bin/pserve pserve.ini --reload
 
 .PHONY: scan-locales
 scan-locales: node_modules/.timestamp i18next-scanner.config.cjs
@@ -136,7 +132,7 @@ scan-locales: node_modules/.timestamp i18next-scanner.config.cjs
 
 .PHONY: updates-py
 updates-py: .venv/.requirements.timestamp
-	$(VENV_BIN)pip list --outdated --format=columns
+	.venv/bin/pip3 list --outdated --format=columns
 
 .PHONY: updates-js
 updates-js: package.json
