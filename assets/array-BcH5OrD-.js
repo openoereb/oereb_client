@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{C as t,a as n,o as r,w as i}from"./blocks-C-cIUPsz.js";import{t as a}from"./jsx-runtime-tLXMZmm6.js";function o(e){let t={code:`code`,h1:`h1`,h3:`h3`,p:`p`,pre:`pre`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,...i(),...e.components};return c.jsxs(c.Fragment,{children:[c.jsx(n,{title:`API Reference/Util/Array`}),`
+`,c.jsx(t.h1,{id:`addifnotcontains`,children:`addIfNotContains`}),`
+`,c.jsx(t.p,{children:`Adds an element to an array only if the array does not already contain the element.`}),`
+`,c.jsx(t.pre,{children:c.jsx(t.code,{className:`language-js`,children:`addIfNotContains(item, target);
+`})}),`
+`,c.jsx(t.h3,{id:`parameters`,children:`Parameters`}),`
+`,c.jsxs(t.table,{children:[c.jsx(t.thead,{children:c.jsxs(t.tr,{children:[c.jsx(t.th,{children:`Param`}),c.jsx(t.th,{children:`Type`}),c.jsx(t.th,{children:`Description`})]})}),c.jsxs(t.tbody,{children:[c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`item`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`*`})}),c.jsx(t.td,{children:`The element to add.`})]}),c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`target`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`Array`})}),c.jsx(t.td,{children:`The target array.`})]})]})]})]})}function s(e={}){let{wrapper:t}={...i(),...e.components};return t?c.jsx(t,{...e,children:c.jsx(o,{...e})}):o(e)}var c;function l(){return(l=e((()=>{c=a(),t(),r()})))()}l();export{s as default};

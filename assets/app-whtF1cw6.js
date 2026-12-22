@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{C as t,a as n,o as r,w as i}from"./blocks-C-cIUPsz.js";import{t as a}from"./jsx-runtime-tLXMZmm6.js";function o(e){let t={code:`code`,h1:`h1`,h3:`h3`,p:`p`,pre:`pre`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,...i(),...e.components};return c.jsxs(c.Fragment,{children:[c.jsx(n,{title:`API Reference/Component/App`}),`
+`,c.jsx(t.h1,{id:`app`,children:`App`}),`
+`,c.jsx(t.p,{children:`The app's main component containing all the child components.`}),`
+`,c.jsx(t.pre,{children:c.jsx(t.code,{className:`language-jsx`,children:`<App config=... />
+`})}),`
+`,c.jsx(t.h3,{id:`parameters`,children:`Parameters`}),`
+`,c.jsxs(t.table,{children:[c.jsx(t.thead,{children:c.jsxs(t.tr,{children:[c.jsx(t.th,{children:`Param`}),c.jsx(t.th,{children:`Type`}),c.jsx(t.th,{children:`Description`})]})}),c.jsx(t.tbody,{children:c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`config`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`Object`})}),c.jsx(t.td,{children:`The parsed application configuration object.`})]})})]})]})}function s(e={}){let{wrapper:t}={...i(),...e.components};return t?c.jsx(t,{...e,children:c.jsx(o,{...e})}):o(e)}var c;function l(){return(l=e((()=>{c=a(),t(),r()})))()}l();export{s as default};

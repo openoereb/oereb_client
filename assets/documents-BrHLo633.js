@@ -1,0 +1,13 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{C as t,a as n,o as r,w as i}from"./blocks-C-cIUPsz.js";import{t as a}from"./jsx-runtime-tLXMZmm6.js";function o(e){let t={code:`code`,h1:`h1`,h3:`h3`,p:`p`,pre:`pre`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,...i(),...e.components};return c.jsxs(c.Fragment,{children:[c.jsx(n,{title:`API Reference/Util/Documents`}),`
+`,c.jsx(t.h1,{id:`adddocumentifnotcontained`,children:`addDocumentIfNotContained`}),`
+`,c.jsx(t.p,{children:`Adds the document to the specified array if it not already existing in the array.`}),`
+`,c.jsx(t.pre,{children:c.jsx(t.code,{className:`language-js`,children:`addDocumentIfNotContained(document, target);
+`})}),`
+`,c.jsx(t.h3,{id:`parameters`,children:`Parameters`}),`
+`,c.jsxs(t.table,{children:[c.jsx(t.thead,{children:c.jsxs(t.tr,{children:[c.jsx(t.th,{children:`Param`}),c.jsx(t.th,{children:`Type`}),c.jsx(t.th,{children:`Description`})]})}),c.jsxs(t.tbody,{children:[c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`document`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`Object`})}),c.jsx(t.td,{children:`The document to be added.`})]}),c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`target`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`Array`})}),c.jsx(t.td,{children:`The target array.`})]})]})]}),`
+`,c.jsx(t.h1,{id:`adddocumentsifnotcontained`,children:`addDocumentsIfNotContained`}),`
+`,c.jsx(t.p,{children:`Accepts an array of documents and a target array and adds only the missing documents.`}),`
+`,c.jsx(t.pre,{children:c.jsx(t.code,{className:`language-js`,children:`addDocumentsIfNotContained(document, target);
+`})}),`
+`,c.jsx(t.h3,{id:`parameters-1`,children:`Parameters`}),`
+`,c.jsxs(t.table,{children:[c.jsx(t.thead,{children:c.jsxs(t.tr,{children:[c.jsx(t.th,{children:`Param`}),c.jsx(t.th,{children:`Type`}),c.jsx(t.th,{children:`Description`})]})}),c.jsxs(t.tbody,{children:[c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`documents`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`Array`})}),c.jsx(t.td,{children:`The list of documents to be added.`})]}),c.jsxs(t.tr,{children:[c.jsx(t.td,{children:`target`}),c.jsx(t.td,{children:c.jsx(`code`,{children:`Array`})}),c.jsx(t.td,{children:`The target array.`})]})]})]})]})}function s(e={}){let{wrapper:t}={...i(),...e.components};return t?c.jsx(t,{...e,children:c.jsx(o,{...e})}):o(e)}var c;function l(){return(l=e((()=>{c=a(),t(),r()})))()}l();export{s as default};
